@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>좀비 기사 게임 지원 | Zombie Knight Game support</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: auto; max-width: 43rem; padding: 1.25rem clamp(1rem, 5vw, 3rem) 4rem;
+      background: #faf9fc; color: #242033; font: 1.05rem/1.75 system-ui, sans-serif;
+      overflow-wrap: anywhere; word-break: keep-all }
+    header, nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: center }
+    header { justify-content: space-between; border-bottom: 1px solid #ccc6db }
+    a { color: #553299; text-underline-offset: .2em }
+    nav a, footer a { display: inline-flex; align-items: center; min-height: 44px }
+    a:focus-visible { outline: 3px solid #00605d; outline-offset: 3px }
+    h1, h2, h3 { line-height: 1.4 }
+    h1 { font-size: 1.1rem }
+    h2 { color: #48257c; font-size: clamp(1.65rem, 6vw, 2.2rem); margin: 0 0 1rem }
+    h3 { font-size: 1.2rem; margin: 1.8rem 0 .45rem }
+    p { margin: 0 }
+    section { padding-top: 2rem; scroll-margin-top: 1rem }
+    section + section { margin-top: 2rem; border-top: 1px solid #ccc6db }
+    footer { margin-top: 1.25rem }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>좀비 기사 <span lang="en">Zombie Knight</span> 1.0</h1>
+    <nav aria-label="언어 / Language"><a href="#ko">한국어</a><a lang="en" href="#en">English</a></nav>
+  </header>
+  <main>
+    <section lang="ko" id="ko" tabindex="-1" aria-labelledby="title-ko">
+      <h2 id="title-ko">게임 지원</h2>
+      <p>iOS 15 이상의 iPhone과 iPad에서 가로 화면으로 즐길 수 있습니다.</p>
+      <h3>인트로는 어떻게 건너뛰나요?</h3>
+      <p>20초 인트로를 한 번 끝까지 보면 다음 실행부터 오른쪽 위에 ‘건너뛰기’ 버튼이 나타납니다. 버튼을 누르면 홈으로 이동합니다.</p>
+      <h3>다음 장은 어떻게 여나요?</h3>
+      <p>홈에서 ‘챕터’를 선택하세요. 직전 장에서 승리하면 다음 장이 열립니다. 일반 모드는 총 15장입니다. 14장을 마치면 챕터 목록의 두 번째 페이지에서 15장을 선택할 수 있습니다.</p>
+      <h3>무한 점수전은 어디에 있나요?</h3>
+      <p>10장에서 승리하면 별도 모드인 ‘무한 점수전’이 열립니다.</p>
+      <h3>진행 상황은 어디에 저장되나요?</h3>
+      <p>진행 상황, 설정, 무한 점수전 기록은 플레이하는 기기에 저장됩니다. 계정이나 로그인은 필요 없습니다.</p>
+      <h3>도움이 필요하신가요?</h3>
+      <p><a href="mailto:messfilm@gmail.com">messfilm@gmail.com</a>으로 문의해 주세요. 오류가 발생한 장과 직전에 한 행동을 알려 주시면 원인을 파악하는 데 도움이 됩니다. 개인정보가 담긴 화면은 보내지 마세요.</p>
+      <footer><a href="../privacy/index.html#ko">개인정보 처리방침</a></footer>
+    </section>
+    <section lang="en" id="en" tabindex="-1" aria-labelledby="title-en">
+      <h2 id="title-en">Game support</h2>
+      <p>Play in landscape on an iPhone or iPad running iOS 15 or later.</p>
+      <h3>How do I skip the intro?</h3>
+      <p>Watch the full 20-second intro once. On future launches, tap the skip button in the upper right to go to the home screen.</p>
+      <h3>How do I unlock the next chapter?</h3>
+      <p>Choose <span lang="ko">챕터</span> (Chapters) on the home screen. Win each chapter to unlock the next. Normal mode has 15 chapters. After winning Chapter 14, go to the second page of the chapter list to select Chapter 15.</p>
+      <h3>Where is endless mode?</h3>
+      <p>Win Chapter 10 to unlock <span lang="ko">무한 점수전</span>, a separate endless scoring mode.</p>
+      <h3>Where is my progress saved?</h3>
+      <p>Your progress, settings and endless mode records are saved on the device you play on. You can play without an account or sign-in.</p>
+      <h3>Need help?</h3>
+      <p>Email <a href="mailto:messfilm@gmail.com">messfilm@gmail.com</a>. If you encounter a problem, tell us which chapter you were playing and what you did just before it happened. Please leave out screenshots that contain personal information.</p>
+      <footer><a href="../privacy/index.html#en">Privacy policy</a></footer>
+    </section>
+  </main>
+</body>
+</html>
